@@ -6,15 +6,6 @@ Team submission for **Business Intelligence Season 10 (Round 1)** — deck *"No 
 - **Domain:** Consumer Finance / Proactive Financial Wellbeing & Customer Segmentation
 - **Policy Note:** This project is **not** a credit-risk scoring exercise. `financial_health_score` is treated strictly as a wellbeing indicator and is never used to approve, deny, reduce, or cancel credit access.
 
-## Repository Structure
-
-```text
-├── README.md
-├── BI10.ipynb
-├── No pain no gain_BI10_R01.pdf
-├── charts/
-└── tables/
-
 ## Dataset & Methodology
 
 Analysis was conducted in **Python** (`pandas`, `seaborn`, `scikit-learn` on Google Colab) using two linked synthetic 2025 datasets joined on `consumer_id`:
@@ -71,4 +62,14 @@ Six non-punitive actions were sized by customer reach (62–250 customers) and v
 
 - **Tenure & Missingness:** 9.1% of customers have < 12 months of history (provisional), and 8.1% lacked a December record (recency median-imputed).
 - **Next Steps:** Add bootstrap stability checks for K-Means, track month-by-month regime shifts, feed target cohorts into a time-split `next_month_low_health_flag` model, and recalibrate thresholds on production data.
+  
+## Repository Structure
+
+```text
+├── README.md
+├── BI10.ipynb
+├── No pain no gain_BI10_R01.pdf
+├── charts/
+└── tables/
+
 
